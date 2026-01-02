@@ -1,0 +1,26 @@
+node_modules
+./node_modules
+#prisma
+#./prisma
+.env
+./.env
+uploads
+./uploads
+#src/public/*
+#/src/public/*
+#/src/public
+#src/public
+#/src/public
+
+# Prisma generated client
+generated/
+
+# PM2
+logs/
+.pm2/
+pids/
+ecosystem.config.js.backup
+
+# PM2 logs
+*.log
+dist/
